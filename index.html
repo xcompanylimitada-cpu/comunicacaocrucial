@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Imersão Crucial - Seja uma pessoa segura ao se posicionar em qualquer conversa e estabelecer comunicações com sabedoria">
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1486912685711162');
+    fbq('track', 'PageView');
+    
+    // Função para trackear cliques nos botões CTA
+    function trackCTA(actionName, buttonType = 'lead') {
+        if (buttonType === 'lead') {
+            fbq('track', 'Lead', {content_name: actionName});
+        } else if (buttonType === 'registration') {
+            fbq('track', 'CompleteRegistration', {content_name: actionName});
+        }
+        console.log('📊 Pixel: Evento trackeado -', actionName);
+    }
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1486912685711162&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    
+    <!-- CONTROLE DE CACHE - IMPEDIR ARMAZENAMENTO -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    
+    <title>Imersão Crucial - Lucas Nascimento</title>
+    
+    <!-- CSS COM PARÂMETRO DE VERSÃO PARA FORÇAR ATUALIZAÇÃO -->
+    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Lado Esquerdo: Textos e Botão -->
+                <div class="hero-left fade-in">
+                    <img src="images/temadaimersao.png" alt="Imersão Crucial" class="hero-logo">
+                    
+                    <h1 class="hero-headline">Seja a pessoa que diz o que precisa ser dito sem sacrificar relações e resultados.</h1>
+                    
+                    <p class="hero-subheadline">Uma Imersão completa com tudo o que você precisa aprender para desenvolver as habilidades de compreensão e comunicação de forma prudente e responsiva, construindo uma mentalidade sábia.</p>
+                    
+                    <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                       class="cta-button" 
+                       target="_blank"
+                       onclick="trackCTA('Hero CTA - Quero Participar', 'registration')">
+                        <span>QUERO PARTICIPAR</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Lado Direito: Foto do Expert -->
+                <div class="hero-right slide-up">
+                    <img src="images/foto headline.png" alt="Lucas Nascimento" class="hero-photo">
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Público-Alvo -->
+    <section class="audience-section" id="publico-alvo">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>Para Quem é Esta Imersão?</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="audience-grid">
+                <div class="audience-card fade-in-scroll">
+                    <i class="fas fa-briefcase"></i>
+                    <h4>Empresários</h4>
+                    <p>Que desejam melhorar a comunicação com sócios, equipes e clientes</p>
+                </div>
+
+                <div class="audience-card fade-in-scroll">
+                    <i class="fas fa-rocket"></i>
+                    <h4>Empreendedores</h4>
+                    <p>Que buscam desenvolver habilidades de liderança para escalar seus negócios</p>
+                </div>
+
+                <div class="audience-card fade-in-scroll">
+                    <i class="fas fa-user-tie"></i>
+                    <h4>Líderes</h4>
+                    <p>Que querem criar equipes de alto desempenho através da comunicação eficaz</p>
+                </div>
+
+                <div class="audience-card fade-in-scroll">
+                    <i class="fas fa-tasks"></i>
+                    <h4>Gestores</h4>
+                    <p>Que precisam lidar com conversas difíceis e tomar decisões importantes</p>
+                </div>
+            </div>
+
+            <div class="cta-center fade-in-scroll">
+                <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                   class="cta-button" 
+                   target="_blank"
+                   onclick="trackCTA('Público-Alvo CTA - Quero Participar', 'registration')">
+                    <span>QUERO PARTICIPAR</span>
+                    <i class="fas fa-rocket"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Para Quem é -->
+    <section class="target-audience" id="para-quem">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>A Imersão é para você que:</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="audience-list">
+                <div class="audience-item fade-in-scroll">
+                    <i class="fas fa-star"></i>
+                    <p>Ainda não tem fundamentos para estabelecer uma comunicação crucial.</p>
+                </div>
+
+                <div class="audience-item fade-in-scroll">
+                    <i class="fas fa-star"></i>
+                    <p>Que tem dificuldade em expressar sua opinião e muitas vezes reage de maneira agressiva ou se cala e acaba se prejudicando.</p>
+                </div>
+
+                <div class="audience-item fade-in-scroll">
+                    <i class="fas fa-star"></i>
+                    <p>Se sente inseguro ou tem medo de errar quando vai expor suas ideias.</p>
+                </div>
+
+                <div class="audience-item fade-in-scroll">
+                    <i class="fas fa-star"></i>
+                    <p>Não consegue dominar discussões e conversas cruciais em seu ambiente de trabalho, prejudicando sua evolução e crescimento de carreira.</p>
+                </div>
+            </div>
+
+            <div class="cta-center fade-in-scroll">
+                <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                   class="cta-button" 
+                   target="_blank"
+                   onclick="trackCTA('Para Quem CTA - Quero Participar', 'registration')">
+                    <span>QUERO PARTICIPAR</span>
+                    <i class="fas fa-rocket"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios da Imersão -->
+    <section class="benefits" id="beneficios">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>O Que Você Vai Aprender</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h4>Comunicação Eficaz</h4>
+                    <p>Aprenda técnicas avançadas de comunicação crucial para conversas difíceis</p>
+                </div>
+
+                <div class="benefit-card fade-in-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>Liderança Responsiva</h4>
+                    <p>Desenvolva uma liderança que inspira, motiva e transforma equipes</p>
+                </div>
+
+                <div class="benefit-card fade-in-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4>Gestão de Conflitos</h4>
+                    <p>Transforme situações desafiadoras em oportunidades de crescimento</p>
+                </div>
+
+                <div class="benefit-card fade-in-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4>Estratégias Práticas</h4>
+                    <p>Ferramentas aplicáveis imediatamente no seu dia a dia empresarial</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOVA SEÇÃO: 6 Pontos Importantes -->
+    <section class="highlights-section" id="pontos-importantes">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>6 Experiências Exclusivas da Imersão</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="highlights-grid">
+                <!-- Ponto 1 -->
+                <div class="highlight-card fade-in-scroll">
+                    <div class="highlight-number">1</div>
+                    <div class="highlight-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Credenciamento + Acolhimento Premium</h3>
+                    <p>Recepção calorosa com mini coffee break, entrega de Kit livro, materiais exclusivos e ambientação para preparar você para um dia transformador.</p>
+                </div>
+
+                <!-- Ponto 2 -->
+                <div class="highlight-card fade-in-scroll">
+                    <div class="highlight-number">2</div>
+                    <div class="highlight-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Conteúdo Profundo com Lucas Nascimento (PhD)</h3>
+                    <p>Aulas teóricas e práticas sobre Comunicação Crucial, Inteligência Emocional e Conversas Transformadoras, baseadas em pesquisa acadêmica real e aplicada.</p>
+                </div>
+
+                <!-- Ponto 3 -->
+                <div class="highlight-card fade-in-scroll">
+                    <div class="highlight-number">3</div>
+                    <div class="highlight-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Networking Estruturado no Almoço (Outback)</h3>
+                    <p>Momento exclusivo de networking com líderes, gestores e profissionais em busca de desenvolvimento — um ambiente propício para conexões estratégicas.</p>
+                </div>
+
+                <!-- Ponto 4 -->
+                <div class="highlight-card fade-in-scroll">
+                    <div class="highlight-number">4</div>
+                    <div class="highlight-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Prática Real: Dinâmicas e Exercícios Aplicados</h3>
+                    <p>Você vivencia situações reais de comunicação sob pressão, com orientação direta e feedback ao vivo.</p>
+                </div>
+
+                <!-- Ponto 5 -->
+                <div class="highlight-card fade-in-scroll">
+                    <div class="highlight-number">5</div>
+                    <div class="highlight-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Prova Social + Jornada de Evolução</h3>
+                    <p>Depoimentos, histórias reais e demonstrações que reforçam a eficácia do método e mostram o impacto na vida e carreira de quem já viveu a experiência.</p>
+                </div>
+
+                <!-- Ponto 6 -->
+                <div class="highlight-card fade-in-scroll">
+                    <div class="highlight-number">6</div>
+                    <div class="highlight-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Encerramento Especial + Certificação + DJ</h3>
+                    <p>Momento final de reflexão, Q&A diretamente com Lucas, entrega de certificados e fechamento com energia elevada para consolidar sua transformação.</p>
+                </div>
+            </div>
+
+            <div class="cta-center fade-in-scroll">
+                <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                   class="cta-button" 
+                   target="_blank"
+                   onclick="trackCTA('6 Pontos CTA - Quero Viver Esta Experiência', 'registration')">
+                    <span>QUERO VIVER ESTA EXPERIÊNCIA</span>
+                    <i class="fas fa-rocket"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Etapas da Imersão -->
+    <section class="stages" id="etapas">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>As 3 Etapas da Imersão</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="stages-grid">
+                <!-- Etapa 1 -->
+                <div class="stage-card fade-in-scroll">
+                    <div class="stage-number">
+                        <span>ETAPA 1</span>
+                    </div>
+                    <h3><i class="fas fa-brain"></i> Comunicação Crucial: Construindo um Reservatório de Ideias</h3>
+                    <p>O objetivo é desenvolver os fundamentos da comunicação crucial para que os líderes superem a mentalidade reativa e criem um "reservatório de ideias" com suas equipes, promovendo uma liderança estratégica e eficaz.</p>
+                    <div class="stage-highlights">
+                        <h4>Principais benefícios:</h4>
+                        <ul>
+                            <li>Desenvolver fundamentos sólidos de comunicação crucial</li>
+                            <li>Superar a mentalidade reativa em situações de tensão</li>
+                            <li>Criar um "reservatório de ideias" com a equipe</li>
+                            <li>Promover liderança estratégica e eficaz</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Etapa 2 -->
+                <div class="stage-card fade-in-scroll">
+                    <div class="stage-number">
+                        <span>ETAPA 2</span>
+                    </div>
+                    <h3><i class="fas fa-user-cog"></i> Comunicação Crucial: Autoconhecimento e Narrativas</h3>
+                    <p>Capacitar líderes para aprimorar a eficácia da sua liderança utilizando técnicas de comunicação verbal e não-verbal, domínio de narrativas e autoconhecimento para lidar com crises e conversas difíceis.</p>
+                    <div class="stage-highlights">
+                        <h4>Principais benefícios:</h4>
+                        <ul>
+                            <li>Aprimorar técnicas de comunicação verbal e não-verbal</li>
+                            <li>Dominar narrativas persuasivas e impactantes</li>
+                            <li>Desenvolver autoconhecimento para liderança eficaz</li>
+                            <li>Lidar com crises e conversas difíceis com confiança</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Etapa 3 -->
+                <div class="stage-card fade-in-scroll">
+                    <div class="stage-number">
+                        <span>ETAPA 3</span>
+                    </div>
+                    <h3><i class="fas fa-balance-scale"></i> Gestão de Conflitos e Engajamento</h3>
+                    <p>Treinar líderes a gerenciar e resolver conflitos de maneira construtiva, mantendo relações saudáveis e produtivas. Assim também, criar engajamento, especialmente em situações de tensão em que as pessoas "explodem ou se fecham".</p>
+                    <div class="stage-highlights">
+                        <h4>Principais benefícios:</h4>
+                        <ul>
+                            <li>Gerenciar e resolver conflitos de maneira construtiva</li>
+                            <li>Manter relações saudáveis e produtivas em ambientes tensos</li>
+                            <li>Criar engajamento mesmo em situações desafiadoras</li>
+                            <li>Lidar com reações extremas (explosão ou silêncio)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grupo para Networking -->
+    <section class="networking-group" id="networking">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>GRUPO PARA NETWORKING</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="networking-content fade-in-scroll">
+                <div class="networking-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                
+                <div class="networking-text-content">
+                    <div class="networking-item">
+                        <h3>Networking Presencial de Alta Qualidade</h3>
+                        <p>Nossas pausas são estratégicas. Durante os coffee breaks e o almoço, você terá o ambiente perfeito para conversar cara a cara com palestrantes e outros participantes, trocar ideias e experiências de forma natural e descontraída, e encontrar futuros parceiros, clientes ou colaboradores em um espaço pensado para a interação.</p>
+                    </div>
+
+                    <div class="networking-item">
+                        <h3>Conexão Contínua no Mundo Digital</h3>
+                        <p>O networking não termina com o evento. Ao se inscrever, você ganha acesso exclusivo ao nosso Grupo de Networking no WhatsApp. Este é um espaço valioso para manter o contato com as pessoas que você conheceu, compartilhar insights, tirar dúvidas e continuar as conversas, além de ficar por dentro de novas oportunidades e colaborações que surgirem na comunidade.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-center fade-in-scroll">
+                <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                   class="cta-button-large" 
+                   target="_blank"
+                   onclick="trackCTA('Networking CTA - Quero Participar do Networking', 'registration')">
+                    <span>QUERO PARTICIPAR DO NETWORKING</span>
+                    <i class="fas fa-rocket"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investimento -->
+    <section class="investment" id="investimento">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>Qual é o investimento para você se tornar um comunicador sábio?</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="pricing-card fade-in-scroll">
+                <div class="price-old">
+                    <span>De</span>
+                    <h3>R$ 1.500,00</h3>
+                </div>
+
+                <div class="price-installment">
+                    <span class="installments">Por 12x de</span>
+                    <div class="price-value">R$ 77,57</div>
+                </div>
+
+                <div class="price-cash">
+                    <span>Ou</span>
+                    <h3>R$ 750,00</h3>
+                    <span>à vista</span>
+                </div>
+
+                <div class="discount-badge">
+                    <i class="fas fa-clock"></i>
+                    <span>Desconto por tempo limitado</span>
+                </div>
+
+                <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                   class="cta-button-large" 
+                   target="_blank"
+                   onclick="trackCTA('Investimento CTA - Quero Me Comunicar com Segurança', 'registration')">
+                    <span>QUERO ME COMUNICAR COM SEGURANÇA</span>
+                    <i class="fas fa-lock"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilitador -->
+    <section class="facilitator" id="facilitador">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>Afinal, quem é Lucas Nascimento?</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="facilitator-content">
+                <div class="facilitator-image fade-in-scroll">
+                    <img src="images/quemsou.png" alt="Lucas Nascimento">
+                </div>
+
+                <div class="facilitator-bio fade-in-scroll">
+                    <h3>Lucas Nascimento</h3>
+                    
+                    <p>É <strong>PhD em Análise do Discurso</strong> pelo Programa de Pós-Graduação em Língua e Cultura da UFBA. <strong>Pós-doutorado pela USP</strong>. É professor de argumentação e análise do discurso na <strong>Universidade Estadual de Feira de Santana</strong>.</p>
+
+                    <p>É líder do <strong>Grupo de Estudos Dialógicos em Discurso e Argumentação (UEFS/CNPq)</strong>. Pesquisador e palestrante no âmbito acadêmico e corporativo. Membro fundador da <strong>Associação Brasileira de Argumentação (ABA)</strong>.</p>
+
+                    <p>Criador da <strong>Análise Dialógica da Argumentação</strong> e tem mais de <strong>15 anos dedicados aos estudos da argumentação persuasiva e da polêmica</strong>. Construiu sua carreira dedicada a ajudar pessoas que precisam da arte de influenciar com sabedoria.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Provas Sociais (Vídeos) -->
+    <section class="social-proof" id="provas-sociais">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>Veja o que os alunos dizem</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="videos-grid">
+                <!-- Depoimento 1 -->
+                <div class="video-card fade-in-scroll">
+                    <div class="video-container">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/ZXW1oEc-LGY" title="Depoimento 1 - Aluno Imersão Crucial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h4>Transformação Pessoal</h4>
+                    <p>Aluno compartilha como a Imersão transformou sua comunicação</p>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="video-card fade-in-scroll">
+                    <div class="video-container">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/BdNIric0UGI" title="Depoimento 2 - Aluno Imersão Crucial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h4>Resultados Profissionais</h4>
+                    <p>Impacto positivo na carreira após aplicar as técnicas aprendidas</p>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="video-card fade-in-scroll">
+                    <div class="video-container">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/iafcjud7pbc" title="Depoimento 3 - Aluno Imersão Crucial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h4>Comunicação Eficaz</h4>
+                    <p>Como melhorou relacionamentos através da comunicação crucial</p>
+                </div>
+
+                <!-- Depoimento 4 -->
+                <div class="video-card fade-in-scroll">
+                    <div class="video-container">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/OoAMCdmU7zc" title="Depoimento 4 - Aluno Imersão Crucial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h4>Liderança Transformada</h4>
+                    <p>Experiência de desenvolvimento de habilidades de liderança</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informações do Evento -->
+    <section class="event-info-section" id="detalhes">
+        <div class="container">
+            <div class="event-details-image fade-in-scroll">
+                <img src="images/HORARIO_DATA_LOCAL.png" alt="Informações do Evento" class="event-details">
+            </div>
+        </div>
+    </section>
+
+    <!-- Patrocinadores -->
+    <section class="sponsors" id="patrocinadores">
+        <div class="container">
+            <div class="section-header fade-in-scroll">
+                <h2>Patrocinadores</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="sponsors-logos fade-in-scroll">
+                <img src="images/MARCAS.png" alt="Patrocinadores" class="sponsors-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="final-cta" id="inscricao">
+        <div class="container">
+            <div class="cta-content fade-in-scroll">
+                <h2>Está Pronto Para Se Comunicar Com Sabedoria?</h2>
+                <p>Não perca esta oportunidade única de transformar sua comunicação e se tornar um líder mais influente e sábio.</p>
+                
+                <a href="https://wa.me/557583051771?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20evento%20de%20Imers%C3%A3o%20Crucial%21" 
+                   class="cta-button-large" 
+                   target="_blank"
+                   onclick="trackCTA('CTA Final - Quero Me Comunicar com Sabedoria', 'registration')">
+                    <span>QUERO ME COMUNICAR COM SABEDORIA</span>
+                    <i class="fas fa-rocket"></i>
+                </a>
+
+                <div class="guarantee">
+                    <i class="fas fa-shield-alt"></i>
+                    <p>Investimento em você e no futuro da sua comunicação</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Imersão Crucial - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT COM CONTROLE DE CACHE E VERIFICAÇÃO DE ATUALIZAÇÃO -->
+    <script src="script.js?v=2.2"></script>
+</body>
+</html>
